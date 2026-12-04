@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: white;
+    color: #333;
+}
+
+.screen {
+    display: none;
+    height: 100vh;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.screen.active {
+    display: flex;
+}
+
+.container {
+    width: 100%;
+    max-width: 320px;
+    margin: auto;
+}
+
+.logo {
+    width: 200px;
+    margin-bottom: 40px;
+}
+
+.logo-small {
+    width: 150px;
+    margin: 20px 0;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+.btn.primary {
+    background: #2f4f2f;
+    color: white;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #b0a48f;
+    border-radius: 30px;
+}
+
+a {
+    color: #2f4f2f;
+    text-decoration: none;
+}
+
+.forgot {
+    display: block;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.checkbox {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.highlight {
+    color: #8b4513;
+}
+/* GENERAL */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #f9f9f9;
+}
+
+/* CONTENEDOR GENERAL DE PANTALLA PRINCIPAL */
+#mainHome {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* HEADER */
+.main-header {
+    padding: 15px;
+    background: #fff;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.user-info .avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.hello {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 4px;
+}
+
+.user-info h3 {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* SEARCH BAR */
+.search-bar {
+    background: #fff;
+    padding: 10px 15px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+/* CATEGORÍAS */
+.categories {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 10px 15px;
+    background: #fff;
+}
+
+.categories button {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: none;
+    background: #eee;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.categories button.active {
+    background: #6b3d26;
+    color: #fff;
+}
+
+/* PRODUCTOS */
+.products {
+    flex: 1;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 10px 15px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.product-card p {
+    font-size: 13px;
+    padding: 5px 8px;
+    text-align: center;
+}
+
+/* MENÚ INFERIOR */
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    background: #fff;
+    padding: 10px 0;
+    border-top: 1px solid #ddd;
+}
+
+.bottom-nav button {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.bottom-nav button.active {
+    color: #6b3d26;
+}

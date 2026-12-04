@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwapMeUp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Pantalla 1: Inicio -->
+    <section id="screen1" class="screen active">
+        <div class="container">
+            <img src="SwapMeUp_Logo.png" alt="SwapMeUp" class="logo">
+            <button onclick="showScreen('screen3')" class="btn primary">Sign Up</button>
+            <button onclick="showScreen('screen2')" class="btn primary">Sign In</button>
+        </div>
+    </section>
+
+    <!-- Pantalla 2: Sign In -->
+    <section id="screen2" class="screen">
+        <div class="container">
+            <h2><span class="highlight">Welcome,</span><br>Glad to see you!</h2>
+            <img src="SwapMeUp_Logo.png" alt="SwapMeUp" class="logo-small">
+
+            <p>Don't have an account? <a href="#" onclick="showScreen('screen3')">Let's create it</a></p>
+            
+            <input type="email" placeholder="Email Address">
+            <input type="password" placeholder="Password">
+            <a href="#" class="forgot">Forgot Password?</a>
+
+            <button class="btn primary" onclick="showScreen('mainHome')">Sign In</button>
+
+            <p>Don't have account? <a href="#" onclick="showScreen('screen3')">Sign Up</a></p>
+        </div>
+    </section>
+
+    <!-- Pantalla 3: Sign Up -->
+    <section id="screen3" class="screen">
+        <div class="container">
+            <img src="SwapMeUp_Logo.png" alt="SwapMeUp" class="logo-small">
+            <h2>Let's create an account</h2>
+
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email Address">
+            <input type="password" placeholder="Password">
+            <input type="password" placeholder="Retype Password">
+
+            
+
+            <label class="checkbox">
+                <input type="checkbox"> I agree to the <a href="#">Terms & Privacy</a>
+            </label>
+
+            <button class="btn primary" onclick="showScreen('mainHome')">Sign Up</button>
+
+            <p>Have an account? <a href="#" onclick="showScreen('screen2')">Sign In</a></p>
+        </div>
+    </section>
+
+        <!-- Pantalla principal -->
+    <section id="mainHome" class="screen">
+        <!-- Encabezado -->
+        <header class="main-header">
+            <div class="user-info">
+                <img src="primary_image.png" alt="User" class="main-image">
+                <div>
+                    <p class="hello">Hello, Shadow Warrior!</p>
+                    <h3>Building collections,<br>One swap at a time.</h3>
+                </div>
+            </div>
+        </header>
+
+        <!-- Barra de búsqueda -->
+        <div class="search-bar">
+            <input type="text" placeholder="What are you looking for?">
+        </div>
+
+        <!-- Filtros de categorías -->
+        <div class="categories">
+            <button onclick="filterCategory('all')" class="active">All</button>
+            <button onclick="filterCategory('popmart')">Pop mart</button>
+            <button onclick="filterCategory('coins')">Coins</button>
+            <button onclick="filterCategory('funko')">Funko</button>
+            <button onclick="filterCategory('cards')">Cards</button>
+        </div>
+
+        <!-- Lista de productos -->
+        <div class="products" id="productList">
+            <!-- Ejemplo de producto -->
+            <div class="product-card" data-category="coins">
+                <img src="coin1.jpg" alt="Coin">
+                <p>Lot of 2 Rare 1967 Washington Quarters</p>
+            </div>
+            <div class="product-card" data-category="popmart">
+                <img src="hirono.jpg" alt="Hirono">
+                <p>Hirono Small World</p>
+            </div>
+            <div class="product-card" data-category="funko">
+                <img src="funko1.jpg" alt="Funko">
+                <p>Pucky The Clown</p>
+            </div>
+            <div class="product-card" data-category="cards">
+                <img src="pokemon.jpg" alt="Cards">
+                <p>Pokémon Card Collection</p>
+            </div>
+        </div>
+
+        <!-- Menú inferior -->
+        <nav class="bottom-nav">
+            <button onclick="showMainTab('mainHome')" class="active">🏠</button>
+            <button onclick="showMainTab('chat')">💬</button>
+            <button onclick="showMainTab('favorites')">❤️</button>
+            <button onclick="showMainTab('profile')">👤</button>
+        </nav>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+

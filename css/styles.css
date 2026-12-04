@@ -121,3 +121,146 @@ footer { padding-block: 28px; text-align: center; color: var(--suave); font-size
 .foto { display: block; }
 .foto-fallback { display: grid; place-items: center; }
 .nota-cert { font-size: .88rem; color: var(--suave); }
+
+/* Floating project image preview (modal) */
+.project-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(20, 15, 15, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+.project-lightbox[hidden] {
+  display: none !important;
+}
+
+body.lightbox-open {
+  overflow: hidden;
+}
+
+/* Floating window */
+.lightbox-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(1000px, 100%);
+  max-height: calc(100vh - 40px);
+  padding: 20px;
+  overflow: hidden;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 18px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
+}
+
+/* Modal header */
+.lightbox-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+}
+
+.lightbox-title {
+  color: var(--principal);
+  font-family: var(--titulos);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.lightbox-close {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--borde);
+  border-radius: 50%;
+  background: var(--superficie);
+  color: var(--principal);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  background: var(--chip);
+}
+
+/* Enlarged image */
+.lightbox-image-wrap {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+}
+
+.lightbox-image {
+  display: block;
+  width: 100%;
+  max-height: calc(100vh - 160px);
+  object-fit: contain;
+}
+
+/* Image navigation */
+.lightbox-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 14px;
+}
+
+.lightbox-arrow {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--borde);
+  border-radius: 50%;
+  background: var(--superficie);
+  color: var(--principal);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.lightbox-arrow:hover {
+  background: var(--chip);
+}
+
+.lightbox-count {
+  min-width: 50px;
+  text-align: center;
+  color: var(--suave);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Indicate that project screenshots are clickable */
+.carousel-image {
+  cursor: zoom-in;
+}
+
+.carousel-image:focus-visible {
+  outline: 3px solid var(--naranja);
+  outline-offset: -3px;
+}
+
+@media (max-width: 600px) {
+  .project-lightbox {
+    padding: 10px;
+  }
+
+  .lightbox-panel {
+    padding: 12px;
+    max-height: calc(100vh - 20px);
+  }
+
+  .lightbox-image {
+    max-height: calc(100vh - 130px);
+  }
+}

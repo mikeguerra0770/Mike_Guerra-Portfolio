@@ -1,29 +1,29 @@
 /* The Fifth Star · original single-page portfolio layout */
 :root {
-  --principal: #1E3A5F;
-  --acento: #0F9488;
-  --naranja: #EA6A12;
-  --fondo: #F6F8FB;
+  --principal: #550707;
+  --acento: #741010;
+  --naranja: #8C1D18;
+  --fondo: #F7F7F7;
   --superficie: #FFFFFF;
-  --texto: #334155;
-  --suave: #64748B;
-  --borde: #E2E8F0;
-  --chip: #E6F4F2;
+  --texto: #202020;
+  --suave: #666666;
+  --borde: #E2E2E2;
+  --chip: #F0EEEE;
   --titulos: "Montserrat", Arial, sans-serif;
   --cuerpo: "Inter", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --principal: #9CC3EE; --acento: #2DD4BF; --naranja: #FB923C;
-    --fondo: #0E1726; --superficie: #16213A; --texto: #D5DEEA;
-    --suave: #94A3B8; --borde: #26344F; --chip: #12363A;
+    --principal: #C96A62; --acento: #E05A50; --naranja: #B94B43;
+    --fondo: #121212; --superficie: #1D1D1D; --texto: #F2F2F2;
+    --suave: #AAAAAA; --borde: #383333; --chip: #302323;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --principal: #9CC3EE; --acento: #2DD4BF; --naranja: #FB923C;
-  --fondo: #0E1726; --superficie: #16213A; --texto: #D5DEEA;
-  --suave: #94A3B8; --borde: #26344F; --chip: #12363A;
+  --principal: #C96A62; --acento: #E05A50; --naranja: #B94B43;
+  --fondo: #121212; --superficie: #1D1D1D; --texto: #F2F2F2;
+  --suave: #AAAAAA; --borde: #383333; --chip: #302323;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }

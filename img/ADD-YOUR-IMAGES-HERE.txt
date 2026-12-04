@@ -1,0 +1,18 @@
+Place your image files in the folders below, keeping the filenames exactly as listed.
+
+Profile photo:
+img/img-Profile-Mike.jpeg
+
+Certification badges:
+img/certifications/Excel-Certification-Mike.jpeg
+img/certifications/TOEIC-Certification-Mike.jpeg (optional, only if you have the badge)
+
+Swap Me Up screenshots:
+img/projects/img-Swap_Me_Up_V1-app.jpeg
+img/projects/img-Swap_Me_Up_V1-xperience.jpeg
+img/projects/img-Swap_Me_Up_V2-app.jpeg
+img/projects/img-Swap_Me_Up_V2-xperience.jpeg
+img/projects/img-Swap_Me_Up_V3-app.jpeg
+img/projects/img-Swap_Me_Up_V3-xperience.jpeg
+
+Each project gallery displays one screenshot at a time. Use the left and right arrows to switch between the two images.

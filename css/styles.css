@@ -264,3 +264,60 @@ body.lightbox-open {
     max-height: calc(100vh - 130px);
   }
 }
+/* Curriculum Vitae section */
+.cv-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 28px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-left: 4px solid var(--principal);
+  border-radius: 14px;
+}
+
+.cv-content {
+  flex: 1 1 280px;
+}
+
+.cv-content h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.cv-content p {
+  color: var(--suave);
+  max-width: 55ch;
+}
+
+.cv-content .cv-note {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cv-actions .btn {
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .cv-card {
+    padding: 20px;
+  }
+
+  .cv-actions {
+    width: 100%;
+  }
+
+  .cv-actions .btn {
+    flex: 1 1 130px;
+  }
+}
